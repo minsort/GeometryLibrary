@@ -9,5 +9,6 @@
     <modules>
         <module>GeometryLibraryCore</module>
         <module>GeometryUtils</module>
+        <module>ThreeDimensionalShapes</module>
     </modules>
 </project>
